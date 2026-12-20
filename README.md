@@ -47,16 +47,16 @@ I enjoy building practical applications, solving problems, and exploring technol
 ---
 
 ## 🚀 Featured Projects
+### [Financial Portfolio Tracker](https://github.com/aayushi1403/Portfolio-Tracker-and-Market-Visualizer)
+A real-time, multi-asset React paper-trading dashboard streaming live WebSocket market data with Market/Limit order execution, automated P&L tracking, Recharts visualizations, and a virtualized trade ledger.
+
+**Tech:** React, Vite, JavaScript (ES6+), Tailwind CSS, Recharts, TanStack Virtual, WebSockets (Binance), Finnhub API, Context API
 
 ### [React Blog App](https://github.com/aayushi1403/React-Blog-App)
 A blog application built using React with authentication and Appwrite backend integration.
 
 **Tech:** React, JavaScript, Appwrite
 
-### [GitHub Profile Finder](https://github.com/aayushi1403/GitHub-Profile-Finder)
-A web application that fetches and displays GitHub user information using the GitHub API.
-
-**Tech:** JavaScript, CSS, GitHub API
 
 ### [Retail Inventory Management System](https://github.com/aayushi1403/Retail-Inventory-Management-System)
 A full-stack inventory management project focused on managing products, warehouses and inventory operations.
